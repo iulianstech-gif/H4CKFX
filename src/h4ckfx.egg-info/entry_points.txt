@@ -1,0 +1,2 @@
+[console_scripts]
+H4CKFX = h4ckfx.cli:main

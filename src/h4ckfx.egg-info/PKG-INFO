@@ -1,0 +1,29 @@
+Metadata-Version: 2.4
+Name: h4ckfx
+Version: 0.1.0
+Summary: A terminal splash screen for H4CKFX
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+
+# H4CKFX
+
+H4CKFX is a terminal splash screen with a Kali-inspired blue theme. It displays
+the tool labels `-n` (nmap), `-m` (masscan), `-j` (john), and `-h` (hashcat).
+These are informational labels; H4CKFX does not run or install those tools.
+
+## Install
+
+Install [pipx](https://pipx.pypa.io/) if it is not already available, then run
+this from the repository directory:
+
+```sh
+pipx install .
+```
+
+Run the splash screen with:
+
+```sh
+H4CKFX
+```
+
+Use `H4CKFX --no-color` to disable ANSI color or `H4CKFX --help` to see options.
